@@ -60,4 +60,21 @@ Developed a machine learning-based fraud detection application using Random Fore
 
 ---
 
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=Poddarvinay25&show_icons=true&theme=tokyonight" height="170" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Poddarvinay25&layout=compact&theme=tokyonight" height="170" />
+</p>
+
+---
+
+## 🔥 GitHub Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Poddarvinay25&theme=tokyonight" />
+</p>
+
 ⭐ Always learning, building, and exploring new technologies!
