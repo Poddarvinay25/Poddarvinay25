@@ -91,4 +91,14 @@ Developed a machine learning-based fraud detection application using Random Fore
   <img src="https://streak-stats.demolab.com?user=Poddarvinay25&theme=tokyonight" />
 </p>
 
+
+---
+
+## 👀 Profile Visitors
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Poddarvinay25&label=Profile%20Views&color=blue&style=for-the-badge" />
+</p>
+
+---
 ⭐ Always learning, building, and exploring new technologies!
