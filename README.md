@@ -76,16 +76,16 @@ Developed a machine learning-based fraud detection application using Random Fore
 
 ## 🏆 My Certifications
 
-- 📜 [Python Certificate](certificates/Poddar%20Vinay_Certificate%20%281%29.pdf)
-- 📊 [MS Excel Certificate](certificates/certificate%20of%20ms%20excel.pdf)
-- 📈 [Data Analysis Certificate](certificates/certification%20of%20DAT%20analysis%20%281%29.pdf)
-- 🗄️ [HackerRank SQL Basic Certificate](certificates/sql_basic%20certificate.pdf)
+- [Python Certificate](https://github.com/vinay-poddar/Poddarvinay25/blob/main/certificates/Poddar%20Vinay_Certificate%20%281%29.pdf)
+- [MS Excel Certificate](https://github.com/vinay-poddar/Poddarvinay25/blob/main/certificates/certificate%20of%20ms%20excel.pdf)
+- [Data Analysis Certificate](https://github.com/vinay-poddar/Poddarvinay25/blob/main/certificates/certification%20of%20DAT%20analysis%20%281%29.pdf)
+- [HackerRank SQL Basic Certificate](https://github.com/vinay-poddar/Poddarvinay25/blob/main/certificates/sql_basic%20certificate.pdf)
 
 ---
 
 ## 📄 My Resume
 
-[📥 View / Download My Resume](resume/Vinay_Poddar_Technical_Resume.pdf)
+📥 [View / Download My Resume](https://github.com/vinay-poddar/Poddarvinay25/blob/main/resume/Vinay_Poddar_Technical_Resume.pdf)
 
 
 ---
