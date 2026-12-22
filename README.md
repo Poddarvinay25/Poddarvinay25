@@ -83,9 +83,12 @@ Developed a machine learning-based fraud detection application using Random Fore
 
 ---
 
+
 ## 📄 My Resume
 
 📥 [View / Download My Resume](https://github.com/vinay-poddar/Poddarvinay25/blob/main/resume/Vinay_Poddar_Technical_Resume.pdf)
+
+---
 
 
 ---
