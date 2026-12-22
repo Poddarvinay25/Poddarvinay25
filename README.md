@@ -71,26 +71,39 @@ Developed a machine learning-based fraud detection application using Random Fore
 
 - [LinkedIn](https://www.linkedin.com/in/poddar-vinay-483a44360/)
 - [GitHub](https://github.com/Poddarvinay25)
-
+---
 ---
 
-## 🏆 My Certifications
+## 🏆 Certifications & Achievements
 
-- [Python Certificate](https://github.com/vinay-poddar/Poddarvinay25/blob/main/certificates/Poddar%20Vinay_Certificate%20%281%29.pdf)
-- [MS Excel Certificate](https://github.com/vinay-poddar/Poddarvinay25/blob/main/certificates/certificate%20of%20ms%20excel.pdf)
-- [Data Analysis Certificate](https://github.com/vinay-poddar/Poddarvinay25/blob/main/certificates/certification%20of%20DAT%20analysis%20%281%29.pdf)
-- [HackerRank SQL Basic Certificate](https://github.com/vinay-poddar/Poddarvinay25/blob/main/certificates/sql_basic%20certificate.pdf)
+Here are my technical certifications and achievements:
+
+| Certification | Organization | Certificate |
+|---|---|---|
+| Python Programming | GeeksforGeeks | [View Certificate](certificates/Poddar%20Vinay_Certificate%20%281%29.pdf) |
+| Introduction to MS Excel | MS Excel | [View Certificate](certificates/certificate%20of%20ms%20excel.pdf) |
+| Data Analyst 101 | SkillUp | [View Certificate](certificates/certification%20of%20DAT%20analysis%20%281%29.pdf) |
+| SQL Basic | HackerRank | [View Certificate](certificates/sql_basic%20certificate.pdf) |
+
+### 🏅 Additional Achievement
+
+- Participated in the Hands On AI Workshop: ML, GenAI & ChatGPT in Action, organized by GeeksforGeeks.
+
+[View Workshop Certificate](certificates/Poddar%20Vinay_Certificate%20%281%29.pdf)
 
 ---
-
 
 ## 📄 My Resume
 
-📥 [View / Download My Resume](https://github.com/vinay-poddar/Poddarvinay25/blob/main/resume/Vinay_Poddar_Technical_Resume.pdf)
+Interested in knowing more about my education, technical skills and projects?
+
+<p align="center">
+  <a href="resume/Vinay_Poddar_Technical_Resume.pdf">
+    <img src="https://img.shields.io/badge/View_My_Resume-PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
+  </a>
+</p>
 
 ---
-
-
 ---
 
 ## 📊 GitHub Statistics
