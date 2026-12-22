@@ -92,9 +92,7 @@ Here are my technical certifications and achievements:
 [View Workshop Certificate](certificates/Poddar%20Vinay_Certificate%20%281%29.pdf)
 
 ---
-## 📄 My Resume
 
-📥 [View / Download My Resume](https://github.com/vinay-poddar/Poddarvinay25/blob/main/resume/Vinay_Poddar_Technical_Resume.pdf)
 ## 📄 My Resume
 
 Interested in knowing more about my education, technical skills and projects?
